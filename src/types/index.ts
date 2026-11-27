@@ -10,7 +10,7 @@ export interface ListBadgesProps {
 }
 
 export interface Project {
-  id: number;
+  id: string;
   href: string;
   title: string;
   git: string;

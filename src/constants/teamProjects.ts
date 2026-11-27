@@ -5,7 +5,7 @@ import watchSpot from "/public/images/whatch_spot_2.jpg";
 
 export const teamProjects = [
   {
-    id: 1,
+    id: crypto.randomUUID(),
     href: "https://tech-stop-woad.vercel.app/",
     git: "https://github.com/OlegTernovuy/TechStop",
     title: "TechStop",
@@ -25,7 +25,7 @@ export const teamProjects = [
     toDo: ["Product card", "CMS", "Product presentation"],
   },
   {
-    id: 2,
+    id: crypto.randomUUID(),
     href: "https://okimmi.github.io/stackNinjas-frontend/",
     git: "https://github.com/Okimmi/stackNinjas-frontend",
     title: "WaterTracker",
@@ -43,7 +43,7 @@ export const teamProjects = [
     toDo: ["Setting modal"],
   },
   {
-    id: 3,
+    id: crypto.randomUUID(),
     href: "https://arag0rn.github.io/project-CodeBusters/",
     git: "https://github.com/Arag0rn/project-CodeBusters",
     title: "Bookshelf",
@@ -62,7 +62,7 @@ export const teamProjects = [
     toDo: ["Shopping List"],
   },
   {
-    id: 4,
+    id: crypto.randomUUID(),
     href: "https://arag0rn.github.io/The-Watch-Spot/",
     git: "https://github.com/Arag0rn/The-Watch-Spot",
     title: "Watch Spot",
