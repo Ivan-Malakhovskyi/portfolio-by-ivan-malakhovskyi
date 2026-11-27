@@ -1,6 +1,7 @@
 import learnLingo from "/public/images/learn_lingo.jpg";
 import carRental from "/public/images/car_rental.jpg";
 import movieSearch from "/public/images/main_page_movies_app.jpg";
+import gamesSearch from "/public/images/games_search.jpg";
 import contactsApp from "/public/images/main_page_contacts.jpg";
 import webStudio from "/public/images/lending.jpg";
 import restaurantTestTask from "/public/images/restaurant_test_task.jpg";
@@ -11,7 +12,7 @@ import restAPI from "/public/images/rest_api.webp";
 
 export const personalProjects = [
   {
-    id: 3,
+    id: crypto.randomUUID(),
     href: "https://portfolio-by-ivan-malakhovskyi.vercel.app/en",
     git: "https://github.com/Ivan-Malakhovskyi/portfolio-by-ivan-malakhovskyi",
     title: "Portfolio",
@@ -29,7 +30,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 4,
+    id: crypto.randomUUID(),
     href: "https://learn-lingo-pet-project.vercel.app/",
     git: "https://github.com/Ivan-Malakhovskyi/learn-lingo-pet-project",
     title: "Learn Lingo",
@@ -50,7 +51,27 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 5,
+    id: crypto.randomUUID(),
+    href: "https://ivan-malakhovskyi.github.io/react-router/",
+    git: "https://github.com/Ivan-Malakhovskyi/react-router",
+    title: "Games search",
+    description: "A responsive React app for searching video games",
+    img: gamesSearch,
+    role: null,
+    workedOn: null,
+    technologies: [
+      "React",
+      "React-Router",
+      "React-context",
+      "Vite",
+      "gh-pages",
+      "Search by query",
+      "HTTP Abort",
+    ],
+    toDo: null,
+  },
+  {
+    id: crypto.randomUUID(),
     href: "https://ivan-malakhovskyi.github.io/test-project-rental-car/",
     git: "https://github.com/Ivan-Malakhovskyi/test-project-rental-car",
     title: "Rental Car",
@@ -62,7 +83,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 6,
+    id: crypto.randomUUID(),
     href: "https://ivan-malakhovskyi.github.io/react-router-movies/",
     git: "https://github.com/Ivan-Malakhovskyi/react-router-movies",
     title: "Movie Search",
@@ -80,7 +101,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 7,
+    id: crypto.randomUUID(),
     href: "https://ivan-malakhovskyi.github.io/signup-signin-redux",
     git: "https://github.com/Ivan-Malakhovskyi/signup-signin-redux",
     title: "Contacts",
@@ -101,7 +122,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 8,
+    id: crypto.randomUUID(),
     href: "https://ivan-malakhovskyi.github.io/adaptive-layout-graphics/",
     git: "https://github.com/Ivan-Malakhovskyi/adaptive-layout-graphics",
     title: "Web Studio",
@@ -113,7 +134,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 9,
+    id: crypto.randomUUID(),
     href: "https://restaurant-test-task.vercel.app/",
     git: "https://github.com/Ivan-Malakhovskyi/restaurant-test-task",
     img: restaurantTestTask,
@@ -130,7 +151,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 10,
+    id: crypto.randomUUID(),
     href: "https://main--contacts-test-task.netlify.app/",
     git: "https://github.com/Ivan-Malakhovskyi/contacts-test-task",
     img: contactsTestTask,
@@ -148,7 +169,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 11,
+    id: crypto.randomUUID(),
     href: "https://ivan-malakhovskyi.github.io/frontend-test-task/",
     git: "https://github.com/Ivan-Malakhovskyi/frontend-test-task",
     img: frontendTestTask,
@@ -160,7 +181,7 @@ export const personalProjects = [
     toDo: null,
   },
   {
-    id: 12,
+    id: crypto.randomUUID(),
     href: "https://contacts-service-v-2.onrender.com/api-docs/",
     git: "https://github.com/Ivan-Malakhovskyi/contacts_rest_api",
     img: restAPI,
