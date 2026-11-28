@@ -10,7 +10,7 @@
     "postbuild": "next-sitemap"
   },
   "engines": {
-    "node": ">=26"
+    "node": "26.x"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.99.0",
