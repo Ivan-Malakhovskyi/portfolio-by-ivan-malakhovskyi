@@ -9,6 +9,9 @@
     "lint": "next lint",
     "postbuild": "next-sitemap"
   },
+  "engines": {
+    "node": ">=26"
+  },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.99.0",
     "@emailjs/browser": "^4.4.1",
